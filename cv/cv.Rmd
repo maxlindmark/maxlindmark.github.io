@@ -113,6 +113,8 @@ BSc. Biology, University of Gothenburg\hfill 2011--2014
 
 [_Current preprints_]
 
+**Lindmark, M.**, Kell, L. T., Griffiths, C. A., & Cardinale, M. (2026). Widespread but not universal productivity declines in Northeast Atlantic fish stocks. *bioRxiv*. <https://doi.org/10.64898/2026.11.30.770161> 
+
 Maioli, F., Vitale, F, **Lindmark, M.**, Orio, A., Berg, C. W., Lindegren, M., Deurs, M. v. & Mildenberger, T. 2026. Empirical Length-at-Maturity for Northeast Atlantic Marine Fishes. *Research Square*. <https://doi.org/10.21203/rs.3.rs-10856339/v1>
 
 Maioli, F., Denderen, P. D. van, **Lindmark, M.**, Montany&egrave;s, M., Ward, E. J., Anderson, S. C., & Lindegren, M. 2026. Thermal niche warming is more consistent than range shifts in marine species under climate change. *bioRxiv*. <https://doi.org/10.64898/2026.02.18.706571>
