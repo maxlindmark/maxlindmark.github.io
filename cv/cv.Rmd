@@ -121,6 +121,8 @@ Maioli, F., Denderen, P. D. van, **Lindmark, M.**, Montany&egrave;s, M., Ward, E
 
 [_Publications_]
 
+29\. Donadi, S., Olin, A., **Lindmark, M**., Ekl&ouml;f, J., Bergtr&ouml;m, U. 2026. More than climate warming: ecosystem reorganisation reshapes fish growth. *Ecography*, Accepted.
+
 28\. Thorson, J. T., Anderson, S. C., **Lindmark, M**. 2026. Temperature carryover effect revealed for marine fishes using spatio-temporal distributed lag models. *Global Change Biology*, 32(11), e71167. <https://doi.org/10.1111/gcb.71167>
 
 27\. Smoli&#324;ski, S., Masnadi, F., Cardinale, M., Bartolino, V., **Lindmark, M**, Haase, S., Go&#241;i, N., Aleksejeva, J., & Bergenius-Nord, M. (2026). Environmental and anthropogenic factors regulating spatiotemporal variation in length-at-age and condition of herring (Clupea harengus) in the Central Baltic Sea. *ICES Journal of Marine Science*, 83(10), fsag205. <https://doi.org/10.1093/icesjms/fsag205>

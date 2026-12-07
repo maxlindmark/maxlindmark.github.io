@@ -40,6 +40,7 @@ Maioli, F., Vitale, F, **Lindmark, M.**, Orio, A., Berg, C. W., Lindegren, M., D
 Maioli, F., Denderen, P. D. van, **Lindmark, M.**, Montany&egrave;s, M., Ward, E. J., Anderson, S. C., & Lindegren, M. 2026. Thermal niche warming is more consistent than range shifts in marine species under climate change. *bioRxiv*. <https://doi.org/10.64898/2026.02.18.706571>
 
 #### Publications
+29\. Donadi, S., Olin, A., **Lindmark, M**., Ekl&ouml;f, J., Bergtr&ouml;m, U. 2026. More than climate warming: ecosystem reorganisation reshapes fish growth. *Ecography*, Accepted.
 
 28\. Thorson, J. T., Anderson, S. C., **Lindmark, M**. 2026. Temperature carryover effect revealed for marine fishes using spatio-temporal distributed lag models. *Global Change Biology*, 32(11), e71167. <https://doi.org/10.1111/gcb.71167>
 

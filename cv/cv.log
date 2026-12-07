@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999994 (TeX Live 2022) (preloaded format=xelatex 2026.11.30)  2 DEC 2026 14:02
+This is XeTeX, Version 3.141592653-2.6-0.999994 (TeX Live 2022) (preloaded format=xelatex 2026.11.30)  7 DEC 2026 11:00
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -820,17 +820,17 @@ File: images/orcid.png Graphic file (type bmp)
 [1
 
 ] [2] [3] [4]
-Underfull \hbox (badness 10000) in paragraph at lines 502--510
+Underfull \hbox (badness 10000) in paragraph at lines 506--514
 
  []
 
 [5] [6]
-Underfull \hbox (badness 10000) in paragraph at lines 699--701
+Underfull \hbox (badness 10000) in paragraph at lines 703--705
  
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 704--705
+Underfull \hbox (badness 10000) in paragraph at lines 708--709
  
  []
 
@@ -838,7 +838,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 704--705
 Here is how much of TeX's memory you used:
  20069 strings out of 478777
  369309 string characters out of 5849638
- 1869979 words of memory out of 5000000
+ 1868979 words of memory out of 5000000
  39818 multiletter control sequences out of 15000+600000
  515784 words of font info for 59 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
